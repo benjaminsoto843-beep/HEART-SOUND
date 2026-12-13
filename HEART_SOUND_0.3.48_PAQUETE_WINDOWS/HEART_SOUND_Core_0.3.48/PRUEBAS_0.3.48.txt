@@ -1,0 +1,22 @@
+HEART SOUND 0.3.48 — informe de pruebas
+
+Compilación Release del núcleo portable: correcta en Linux (GCC 14.2.0).
+Pruebas CTest: 12/12 superadas.
+
+Incluye:
+- heart_dsp_tests
+- heart_library_playlist
+- heart_playlist_file_m3u8
+- heart_playback_runtime
+- heart_player_presentation
+- heart_audio_profile_persistence
+- heart_playback_status
+- heart_wasapi_device_enumeration
+- heart_playlist_transport
+- heart_transport_controls
+- heart_mp3_playback_pipeline
+- heart_flac_playback_pipeline
+
+Cambio de 0.3.48: guardado y recuperación automática del perfil predeterminado en la GUI Windows.
+
+Límite de validación: la GUI Win32 y el dispositivo WASAPI no se compilaron ni probaron en este entorno Linux. Se requiere compilación y prueba en Windows real antes de confirmar esa parte.

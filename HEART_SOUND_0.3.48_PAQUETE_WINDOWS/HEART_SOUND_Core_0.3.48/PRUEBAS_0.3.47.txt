@@ -1,0 +1,35 @@
+HEART SOUND 0.3.47 — informe de pruebas
+
+Compilación Release del núcleo: correcta en Linux.
+Internal ctest changing into directory: /mnt/data/heartsound_work/HEART_SOUND_Core_0.3.46/build_047
+Test project /mnt/data/heartsound_work/HEART_SOUND_Core_0.3.46/build_047
+      Start  1: heart_dsp_tests
+ 1/12 Test  #1: heart_dsp_tests ...................   Passed    0.01 sec
+      Start  2: heart_library_playlist
+ 2/12 Test  #2: heart_library_playlist ............   Passed    0.00 sec
+      Start  3: heart_playlist_file_m3u8
+ 3/12 Test  #3: heart_playlist_file_m3u8 ..........   Passed    0.00 sec
+      Start  4: heart_playback_runtime
+ 4/12 Test  #4: heart_playback_runtime ............   Passed    0.00 sec
+      Start  5: heart_player_presentation
+ 5/12 Test  #5: heart_player_presentation .........   Passed    0.00 sec
+      Start  6: heart_audio_profile_persistence
+ 6/12 Test  #6: heart_audio_profile_persistence ...   Passed    0.00 sec
+      Start  7: heart_playback_status
+ 7/12 Test  #7: heart_playback_status .............   Passed    0.00 sec
+      Start  8: heart_wasapi_device_enumeration
+ 8/12 Test  #8: heart_wasapi_device_enumeration ...   Passed    0.00 sec
+      Start  9: heart_playlist_transport
+ 9/12 Test  #9: heart_playlist_transport ..........   Passed    0.01 sec
+      Start 10: heart_transport_controls
+10/12 Test #10: heart_transport_controls ..........   Passed    0.00 sec
+      Start 11: heart_mp3_playback_pipeline
+11/12 Test #11: heart_mp3_playback_pipeline .......   Passed    0.00 sec
+      Start 12: heart_flac_playback_pipeline
+12/12 Test #12: heart_flac_playback_pipeline ......   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 12
+
+Total Test time (real) =   0.05 sec
+
+La interfaz Win32 y la salida WASAPI requieren compilación y prueba en Windows real.

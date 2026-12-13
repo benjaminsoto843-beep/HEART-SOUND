@@ -1,0 +1,21 @@
+HEART SOUND 0.3.48 - PAQUETE PARA GENERAR LA APP DE WINDOWS
+
+Este paquete contiene el código y una compilación automática para Windows x64.
+No contiene un .exe ya compilado: el entorno de trabajo actual no es Windows.
+
+FORMA AUTOMÁTICA (recomendada):
+1. Sube el contenido de esta carpeta a un repositorio GitHub tuyo.
+2. Abre la pestaña Actions del repositorio.
+3. Ejecuta “HEART SOUND - Compilar para Windows” (Run workflow), o espera a que termine el flujo al subir los archivos.
+4. Cuando termine correctamente, abre la ejecución y descarga el artefacto
+   HEART_SOUND_0.3.48_WINDOWS_x64.
+5. Extrae el ZIP y abre heart_player_gui.exe.
+
+El flujo compila la ventana Windows, incluye las DLL de libsndfile y ejecuta las pruebas.
+Si la compilación o las pruebas fallan, no publica el artefacto.
+
+IMPORTANTE SOBRE EL ALCANCE:
+Esta versión es un reproductor HEART SOUND con procesamiento de audio para los archivos
+que reproduce dentro de la aplicación. Todavía NO es un mejorador global de Windows:
+no procesa automáticamente Chrome, YouTube Music ni el audio de otros juegos.
+No modifica los archivos originales.

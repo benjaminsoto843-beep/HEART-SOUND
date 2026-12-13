@@ -1,0 +1,23 @@
+HEART SOUND Core 0.3.42 - reporte de validacion
+
+Entorno: Linux x86_64, GCC 14.2.0, CMake Release.
+Configuracion: HEART_BUILD_TESTS=ON.
+Resultado: compilacion de los objetivos disponibles completada correctamente.
+CTest: 10/10 pruebas aprobadas.
+
+Pruebas:
+1. heart_dsp_tests
+2. heart_library_playlist
+3. heart_playback_runtime
+4. heart_player_presentation
+5. heart_playback_status
+6. heart_wasapi_device_enumeration
+7. heart_playlist_transport
+8. heart_transport_controls
+9. heart_mp3_playback_pipeline
+10. heart_flac_playback_pipeline
+
+Alcance de validacion:
+- Se compilo y probo el nucleo C++ y sus pruebas disponibles en Linux.
+- La interfaz Win32/WASAPI no se pudo compilar ni ejecutar en este entorno Linux; requiere validacion en Windows.
+- La version aun solicita 48 kHz desde la interfaz y aun no tiene barra de progreso/seek visual.

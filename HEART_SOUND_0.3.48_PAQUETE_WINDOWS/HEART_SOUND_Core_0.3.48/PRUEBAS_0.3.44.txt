@@ -1,0 +1,24 @@
+HEART SOUND Core 0.3.44
+
+Cambios:
+- Barra de progreso en la ventana Windows con tiempo actual y duración total.
+- Búsqueda por posición habilitada únicamente cuando la canción está pausada.
+- La interfaz no sobrescribe la posición mientras el usuario arrastra el control.
+- La búsqueda utiliza PlaylistPlaybackController::seekToSeconds, que detiene y coordina los hilos antes de tocar el decodificador.
+- Inicialización del control Trackbar de Windows y enlace de Comctl32.
+
+Validación ejecutada:
+- Compilación Release del núcleo C++ con GCC 14.2.0 y CMake en Linux: correcta.
+- CTest: 10/10 pruebas aprobadas.
+- MP3 y FLAC: pruebas del pipeline y búsqueda en PlaybackSession aprobadas.
+- ZIP: comprobación de integridad realizada tras empaquetar.
+
+Límites conocidos:
+- La interfaz Win32 no pudo compilarse ni ejecutarse aquí: el entorno Linux no dispone de compilador cruzado MinGW ni de WASAPI.
+- La barra de progreso de la GUI está implementada en código, pero requiere validación en Windows real antes de considerarla probada de extremo a extremo.
+- Los formatos disponibles dependen de la versión de libsndfile instalada.
+
+Compilación del núcleo:
+cmake -S . -B build -DHEART_BUILD_TESTS=ON -DCMAKE_BUILD_TYPE=Release
+cmake --build build --config Release
+ctest --test-dir build --output-on-failure

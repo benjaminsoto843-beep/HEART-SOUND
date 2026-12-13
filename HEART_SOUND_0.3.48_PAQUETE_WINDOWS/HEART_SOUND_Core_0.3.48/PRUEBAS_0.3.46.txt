@@ -1,0 +1,14 @@
+HEART SOUND 0.3.46 — informe de pruebas
+
+Compilación Release del núcleo: correcta (GCC 14.2, Linux).
+CTest: 12/12 pruebas aprobadas.
+
+Prueba nueva: heart_audio_profile_persistence
+- Guardado y carga del perfil HEART Live.
+- Conservación de parámetros DSP y EQ.
+- Aplicación del perfil al motor DSP.
+- Rechazo de versión/formato inválido sin modificar el perfil destino.
+
+También pasan las pruebas existentes de DSP, biblioteca/listas, runtime, presentación, estado, enumeración de dispositivos, transporte y pipeline MP3/FLAC.
+
+No validado aquí: ventana Win32 y salida WASAPI en Windows/HP Victus.

@@ -1,0 +1,22 @@
+HEART SOUND Core 0.3.43
+
+Cambios principales:
+- Contador de frames realmente renderizados a la frecuencia de salida.
+- Posición y duración de la sesión en segundos.
+- Búsqueda temporal segura desde el controlador, solo en pausa.
+- Pruebas de búsqueda y medición extendidas para MP3 y FLAC.
+
+Validación ejecutada en Linux:
+- Compilación Release con GCC/CMake completada.
+- CTest: 10/10 pruebas aprobadas.
+- Incluye pruebas MP3 y FLAC del pipeline y de la búsqueda en la sesión.
+
+Límites:
+- La GUI Win32/WASAPI no se compiló ni ejecutó en este entorno Linux.
+- La barra visual de progreso y su control deslizante todavía no están conectados a la ventana; la API del núcleo ya está preparada y probada.
+- MP3/FLAC y otros formatos dependen de la libsndfile disponible en el sistema.
+
+Compilación:
+cmake -S . -B build -DHEART_BUILD_TESTS=ON -DCMAKE_BUILD_TYPE=Release
+cmake --build build --config Release
+ctest --test-dir build --output-on-failure

@@ -1,0 +1,19 @@
+HEART SOUND Core 0.3.45
+
+Cambios probados:
+- Exportación M3U8 UTF-8 con rutas relativas respecto de la ubicación del archivo de lista.
+- Importación M3U8 con resolución de rutas relativas, comentarios y metadatos EXTINF.
+- Incorporación de archivos faltantes a la biblioteca sin duplicar su índice.
+- Conservación del orden de la lista y soporte para entradas repetidas.
+- Rechazo de rutas de destino vacías y validación de errores de lectura/escritura.
+- MusicLibrary::addFile() comparte la detección de formato y la comprobación del decodificador.
+
+Validación ejecutada:
+- Compilación Release del núcleo C++ con GCC 14.2.0: correcta.
+- CTest: 11/11 pruebas aprobadas.
+- Prueba nueva heart_playlist_file_m3u8: exportación/importación de ida y vuelta aprobada.
+- Pruebas previas DSP, biblioteca, transporte, estado, runtime y pipeline MP3/FLAC: aprobadas.
+
+Límites conocidos:
+- La GUI Win32/WASAPI requiere compilación y prueba en Windows real; no se pudo validar de extremo a extremo en Linux.
+- Los formatos comprimidos dependen de la versión de libsndfile disponible.
